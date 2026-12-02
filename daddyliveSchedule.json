@@ -1,21 +1,5 @@
 {
     "Tuesday 01st Dec 2026": {
-        "PPV Events": [
-            {
-                "event": "\ud83c\udfc1 Snowball Derby Kickoff Show",
-                "time": "00:45",
-                "time_visible": "00:45",
-                "channels": [
-                    {
-                        "channel_name": "FloRacing PPV",
-                        "channel_id": "30",
-                        "channel_href": "/watch.php?id=30",
-                        "channel_title": "FloRacing PPV",
-                        "data_ch": "floracing ppv"
-                    }
-                ]
-            }
-        ],
         "Upcoming Events": [
             {
                 "event": "\u26bd\ud83c\uddf6\ud83c\udde6 FIFA U-17 World Cup | Qatar | 19 November \u2013 13 December 2026",
@@ -3563,7 +3547,7 @@
                 ]
             },
             {
-                "event": "\u26bd CONCACAF W Championship Semi Final 1 \ud83c\udf0e : Canada W vs Mexico W",
+                "event": "\u26bd CONCACAF W Championship : Canada W vs Mexico W Semi Final 1 \ud83c\udf0e",
                 "time": "22:00",
                 "time_visible": "22:00",
                 "channels": [
@@ -3619,20 +3603,6 @@
                 ]
             },
             {
-                "event": "\u26bd Bolivia Division Profesional : Tomayapo vs Guabira",
-                "time": "22:15",
-                "time_visible": "22:15",
-                "channels": [
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1203",
-                        "channel_href": "/watch.php?id=1203",
-                        "channel_title": "Event SD Stream",
-                        "data_ch": "event sd stream"
-                    }
-                ]
-            },
-            {
                 "event": "\u26bd Colombia Primera A : Atl\u00e9tico Bucaramanga \ud83c\udde8\ud83c\uddf4 vs Deportivo Cali \ud83c\udde8\ud83c\uddf4",
                 "time": "23:20",
                 "time_visible": "23:20",
@@ -3680,6 +3650,13 @@
                         "data_ch": "win+ futbol"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1207",
+                        "channel_href": "/watch.php?id=1207",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
                         "channel_name": "FOX Deportes",
                         "channel_id": "643",
                         "channel_href": "/watch.php?id=643",
@@ -3689,7 +3666,7 @@
                 ]
             },
             {
-                "event": "\u26bd CONCACAF W Championship : Semi Final 2 \ud83c\udf0e",
+                "event": "\u26bd CONCACAF W Championship : USA W vs Jamaica W Semi Final 2 \ud83c\udf0e",
                 "time": "01:30",
                 "time_visible": "01:30",
                 "channels": [
@@ -3699,6 +3676,13 @@
                         "channel_href": "/watch.php?id=910",
                         "channel_title": "CBS Sports Golazo",
                         "data_ch": "cbs sports golazo"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1206",
+                        "channel_href": "/watch.php?id=1206",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "ESPN4 Brazil",
@@ -4496,6 +4480,13 @@
                         "data_ch": "nba league pass"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1213",
+                        "channel_href": "/watch.php?id=1213",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
                         "channel_name": "MagentaSport 5 Greece",
                         "channel_id": "626",
                         "channel_href": "/watch.php?id=626",
@@ -4522,6 +4513,13 @@
                         "channel_href": "/watch.php?id=4",
                         "channel_title": "NBA League Pass",
                         "data_ch": "nba league pass"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1212",
+                        "channel_href": "/watch.php?id=1212",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "NBC USA",
@@ -4664,6 +4662,13 @@
                         "data_ch": "nba league pass"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1211",
+                        "channel_href": "/watch.php?id=1211",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
                         "channel_name": "RDS 2 CA",
                         "channel_id": "840",
                         "channel_href": "/watch.php?id=840",
@@ -4713,6 +4718,13 @@
                         "data_ch": "nba league pass"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1210",
+                        "channel_href": "/watch.php?id=1210",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
                         "channel_name": "Backup Stream",
                         "channel_id": "4070",
                         "channel_href": "/watch.php?id=4070",
@@ -4732,6 +4744,13 @@
                         "channel_href": "/watch.php?id=7",
                         "channel_title": "NBA League Pass",
                         "data_ch": "nba league pass"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1209",
+                        "channel_href": "/watch.php?id=1209",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "NBCS Bay Area",
@@ -6488,6 +6507,13 @@
                         "data_ch": "nhl gamecenter"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203",
+                        "channel_href": "/watch.php?id=1203",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
                         "channel_name": "Nova Sport 1 CZ",
                         "channel_id": "1021",
                         "channel_href": "/watch.php?id=1021",
@@ -6528,6 +6554,13 @@
                         "channel_href": "/watch.php?id=13",
                         "channel_title": "NHL Gamecenter",
                         "data_ch": "nhl gamecenter"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1205",
+                        "channel_href": "/watch.php?id=1205",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "TNT USA",
@@ -6577,6 +6610,13 @@
                         "channel_href": "/watch.php?id=14",
                         "channel_title": "NHL Gamecenter",
                         "data_ch": "nhl gamecenter"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204",
+                        "channel_href": "/watch.php?id=1204",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "Viaplay Sports 2 UK",
@@ -6640,6 +6680,13 @@
                         "channel_href": "/watch.php?id=15",
                         "channel_title": "NHL Gamecenter",
                         "data_ch": "nhl gamecenter"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1208",
+                        "channel_href": "/watch.php?id=1208",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -6654,6 +6701,13 @@
                         "channel_href": "/watch.php?id=16",
                         "channel_title": "NHL Gamecenter",
                         "data_ch": "nhl gamecenter"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1215",
+                        "channel_href": "/watch.php?id=1215",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "TVA Sports",
@@ -6689,6 +6743,13 @@
                         "channel_href": "/watch.php?id=17",
                         "channel_title": "NHL Gamecenter",
                         "data_ch": "nhl gamecenter"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1214",
+                        "channel_href": "/watch.php?id=1214",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "Sportsnet One",
