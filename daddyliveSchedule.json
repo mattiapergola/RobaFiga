@@ -3022,6 +3022,13 @@
                         "data_ch": "willow cricket"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1207",
+                        "channel_href": "/watch.php?id=1207",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
                         "channel_name": "TNT Sports 1 UK",
                         "channel_id": "31",
                         "channel_href": "/watch.php?id=31",
@@ -3870,25 +3877,39 @@
                         "data_ch": "netflix ppv"
                     },
                     {
-                        "channel_name": "Netflix PPV",
-                        "channel_id": "5",
-                        "channel_href": "/watch.php?id=5",
-                        "channel_title": "Netflix PPV",
-                        "data_ch": "netflix ppv"
-                    },
-                    {
-                        "channel_name": "Netflix PPV",
-                        "channel_id": "6",
-                        "channel_href": "/watch.php?id=6",
-                        "channel_title": "Netflix PPV",
-                        "data_ch": "netflix ppv"
-                    },
-                    {
                         "channel_name": "Event SD Stream",
                         "channel_id": "1212",
                         "channel_href": "/watch.php?id=1212",
                         "channel_title": "Event SD Stream",
                         "data_ch": "event sd stream"
+                    },
+                    {
+                        "channel_name": "Netflix PPV",
+                        "channel_id": "170",
+                        "channel_href": "/watch.php?id=170",
+                        "channel_title": "Netflix PPV",
+                        "data_ch": "netflix ppv"
+                    },
+                    {
+                        "channel_name": "Netflix PPV",
+                        "channel_id": "171",
+                        "channel_href": "/watch.php?id=171",
+                        "channel_title": "Netflix PPV",
+                        "data_ch": "netflix ppv"
+                    },
+                    {
+                        "channel_name": "Netflix PPV",
+                        "channel_id": "172",
+                        "channel_href": "/watch.php?id=172",
+                        "channel_title": "Netflix PPV",
+                        "data_ch": "netflix ppv"
+                    },
+                    {
+                        "channel_name": "Netflix",
+                        "channel_id": "5000",
+                        "channel_href": "/watch.php?id=5000",
+                        "channel_title": "Netflix",
+                        "data_ch": "netflix"
                     }
                 ]
             },
@@ -4124,6 +4145,13 @@
                         "channel_href": "/watch.php?id=343",
                         "channel_title": "USA Network",
                         "data_ch": "usa network"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1206",
+                        "channel_href": "/watch.php?id=1206",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "Sport 5 PLUS Israel",
@@ -5537,6 +5565,13 @@
                         "data_ch": "nba league pass"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204",
+                        "channel_href": "/watch.php?id=1204",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
                         "channel_name": "TSN4",
                         "channel_id": "114",
                         "channel_href": "/watch.php?id=114",
@@ -6399,8 +6434,8 @@
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
                 "event": "Russia KHL/MHL",
-                "time": "19:24",
-                "time_visible": "19:24",
+                "time": "23:24",
+                "time_visible": "23:24",
                 "channels": [
                     {
                         "channel_name": "KHL TV",
@@ -6413,8 +6448,8 @@
             },
             {
                 "event": "Russia KHL/MHL",
-                "time": "19:24",
-                "time_visible": "19:24",
+                "time": "23:24",
+                "time_visible": "23:24",
                 "channels": [
                     {
                         "channel_name": "KHL Prime",
@@ -6766,6 +6801,13 @@
                         "data_ch": "nhl gamecenter"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202",
+                        "channel_href": "/watch.php?id=1202",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
                         "channel_name": "NHL Network USA",
                         "channel_id": "663",
                         "channel_href": "/watch.php?id=663",
@@ -6829,6 +6871,13 @@
                         "data_ch": "nhl gamecenter"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201",
+                        "channel_href": "/watch.php?id=1201",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
                         "channel_name": "NBCS Philadelphia",
                         "channel_id": "777",
                         "channel_href": "/watch.php?id=777",
@@ -6885,6 +6934,13 @@
                         "data_ch": "nhl gamecenter"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203",
+                        "channel_href": "/watch.php?id=1203",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
                         "channel_name": "Viaplay Sports 2 UK",
                         "channel_id": "550",
                         "channel_href": "/watch.php?id=550",
@@ -6932,6 +6988,13 @@
                         "channel_href": "/watch.php?id=4",
                         "channel_title": "NHL Gamecenter",
                         "data_ch": "nhl gamecenter"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1208",
+                        "channel_href": "/watch.php?id=1208",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "Viaplay Sports 1 UK",
