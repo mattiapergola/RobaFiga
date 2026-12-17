@@ -779,6 +779,13 @@
                         "channel_href": "/watch.php?id=886",
                         "channel_title": "SONY TEN 2",
                         "data_ch": "sony ten 2"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201",
+                        "channel_href": "/watch.php?id=1201",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -807,6 +814,13 @@
                         "channel_href": "/watch.php?id=1",
                         "channel_title": "CBC Sport Azerbaijan",
                         "data_ch": "cbc sport azerbaijan"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202",
+                        "channel_href": "/watch.php?id=1202",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -821,6 +835,13 @@
                         "channel_href": "/watch.php?id=2",
                         "channel_title": "Thmanyah",
                         "data_ch": "thmanyah"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203",
+                        "channel_href": "/watch.php?id=1203",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "Sportklub 1 Croatia",
@@ -891,6 +912,13 @@
                         "channel_href": "/watch.php?id=8",
                         "channel_title": "Thmanyah",
                         "data_ch": "thmanyah"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204",
+                        "channel_href": "/watch.php?id=1204",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "Sport TV2 Portugal",
@@ -2911,6 +2939,146 @@
         ],
         "Snooker \ud83c\udfb1": [
             {
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Jiang Jun \ud83c\udde8\ud83c\uddf3 vs Kyren Wilson \ud83c\udff4",
+                "time": "13:00",
+                "time_visible": "13:00",
+                "channels": [
+                    {
+                        "channel_name": "Live HD Feed",
+                        "channel_id": "186",
+                        "channel_href": "/watch.php?id=186",
+                        "channel_title": "Live HD Feed",
+                        "data_ch": "live hd feed"
+                    }
+                ]
+            },
+            {
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Jimmy Robertson \ud83c\udff4 vs Pang Junxu \ud83c\udde8\ud83c\uddf3",
+                "time": "13:00",
+                "time_visible": "13:00",
+                "channels": [
+                    {
+                        "channel_name": "Live HD Feed",
+                        "channel_id": "187",
+                        "channel_href": "/watch.php?id=187",
+                        "channel_title": "Live HD Feed",
+                        "data_ch": "live hd feed"
+                    }
+                ]
+            },
+            {
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Neil Robertson \ud83c\udde6\ud83c\uddfa vs Mark Williams \ud83c\udff4",
+                "time": "15:00",
+                "time_visible": "15:00",
+                "channels": [
+                    {
+                        "channel_name": "Live HD Feed",
+                        "channel_id": "188",
+                        "channel_href": "/watch.php?id=188",
+                        "channel_title": "Live HD Feed",
+                        "data_ch": "live hd feed"
+                    }
+                ]
+            },
+            {
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Tom Ford \ud83c\udff4 vs Zhou Yuelong \ud83c\udde8\ud83c\uddf3",
+                "time": "15:00",
+                "time_visible": "15:00",
+                "channels": [
+                    {
+                        "channel_name": "Live HD Feed",
+                        "channel_id": "189",
+                        "channel_href": "/watch.php?id=189",
+                        "channel_title": "Live HD Feed",
+                        "data_ch": "live hd feed"
+                    }
+                ]
+            },
+            {
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Zhao Xintong \ud83c\udde8\ud83c\uddf3 vs Si Jiahui \ud83c\udde8\ud83c\uddf3",
+                "time": "19:00",
+                "time_visible": "19:00",
+                "channels": [
+                    {
+                        "channel_name": "Live HD Feed",
+                        "channel_id": "190",
+                        "channel_href": "/watch.php?id=190",
+                        "channel_title": "Live HD Feed",
+                        "data_ch": "live hd feed"
+                    }
+                ]
+            },
+            {
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Zhang Anda \ud83c\udde8\ud83c\uddf3 vs Wu Yize \ud83c\udde8\ud83c\uddf3",
+                "time": "19:00",
+                "time_visible": "19:00",
+                "channels": [
+                    {
+                        "channel_name": "Live HD Feed",
+                        "channel_id": "191",
+                        "channel_href": "/watch.php?id=191",
+                        "channel_title": "Live HD Feed",
+                        "data_ch": "live hd feed"
+                    }
+                ]
+            },
+            {
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Barry Hawkins \ud83c\udff4 vs John Higgins \ud83c\udff4",
+                "time": "21:00",
+                "time_visible": "21:00",
+                "channels": [
+                    {
+                        "channel_name": "Live HD Feed",
+                        "channel_id": "192",
+                        "channel_href": "/watch.php?id=192",
+                        "channel_title": "Live HD Feed",
+                        "data_ch": "live hd feed"
+                    }
+                ]
+            },
+            {
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Lyu Haotian \ud83c\udde8\ud83c\uddf3 vs Mark Allen \ud83c\uddec\ud83c\udde7",
+                "time": "21:00",
+                "time_visible": "21:00",
+                "channels": [
+                    {
+                        "channel_name": "Live HD Feed",
+                        "channel_id": "193",
+                        "channel_href": "/watch.php?id=193",
+                        "channel_title": "Live HD Feed",
+                        "data_ch": "live hd feed"
+                    }
+                ]
+            },
+            {
+                "event": "\ud83c\udfb1 Snooker Scottish Open \u2013 Table 1",
+                "time": "13:00",
+                "time_visible": "13:00",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1296",
+                        "channel_href": "/watch.php?id=1296",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    }
+                ]
+            },
+            {
+                "event": "\ud83c\udfb1 Snooker Scottish Open \u2013 Table 2",
+                "time": "13:00",
+                "time_visible": "13:00",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1297",
+                        "channel_href": "/watch.php?id=1297",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    }
+                ]
+            },
+            {
                 "event": "\ud83c\udfb1 Scottish Open | Round 1",
                 "time": "13:00",
                 "time_visible": "13:00",
@@ -4657,6 +4825,20 @@
         ],
         "Darts \ud83c\udfaf": [
             {
+                "event": "\ud83c\udfaf PDC World Darts Championship",
+                "time": "12:45",
+                "time_visible": "12:45",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1295",
+                        "channel_href": "/watch.php?id=1295",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    }
+                ]
+            },
+            {
                 "event": "\ud83c\udfaf World Darts Championship \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f",
                 "time": "12:30",
                 "time_visible": "12:30",
@@ -4946,8 +5128,8 @@
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
                 "event": "Russia KHL/MHL",
-                "time": "07:43",
-                "time_visible": "07:43",
+                "time": "13:08",
+                "time_visible": "13:08",
                 "channels": [
                     {
                         "channel_name": "KHL TV",
@@ -4960,8 +5142,8 @@
             },
             {
                 "event": "Russia KHL/MHL",
-                "time": "07:43",
-                "time_visible": "07:43",
+                "time": "13:08",
+                "time_visible": "13:08",
                 "channels": [
                     {
                         "channel_name": "KHL Prime",
