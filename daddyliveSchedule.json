@@ -559,6 +559,48 @@
                 ]
             },
             {
+                "event": "\u26bd Vietnam \ud83c\uddfb\ud83c\uddf3 - V.League 1 \u2013 Hai Phong FC \ud83c\uddfb\ud83c\uddf3 vs Ho Chi Minh City FC \ud83c\uddfb\ud83c\uddf3",
+                "time": "12:00",
+                "time_visible": "12:00",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201",
+                        "channel_href": "/watch.php?id=1201",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    }
+                ]
+            },
+            {
+                "event": "\u26bd Vietnam \ud83c\uddfb\ud83c\uddf3 - V.League 1 \u2013 SHB Da Nang \ud83c\uddfb\ud83c\uddf3 vs Cong An Ha Noi FC \ud83c\uddfb\ud83c\uddf3",
+                "time": "12:00",
+                "time_visible": "12:00",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202",
+                        "channel_href": "/watch.php?id=1202",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    }
+                ]
+            },
+            {
+                "event": "\u26bd Vietnam \ud83c\uddfb\ud83c\uddf3 - V.League 2 \u2013 Bac Ninh FC \ud83c\uddfb\ud83c\uddf3 vs Dong A Thanh Hoa \ud83c\uddfb\ud83c\uddf3",
+                "time": "12:00",
+                "time_visible": "12:00",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203",
+                        "channel_href": "/watch.php?id=1203",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    }
+                ]
+            },
+            {
                 "event": "\u26bd Indian Super League : Mumbai City \ud83c\uddee\ud83c\uddf3 vs Inter Kashi \ud83c\uddee\ud83c\uddf3",
                 "time": "14:00",
                 "time_visible": "14:00",
@@ -604,6 +646,13 @@
                         "channel_href": "/watch.php?id=63",
                         "channel_title": "beIN Sports 2 Turkey",
                         "data_ch": "bein sports 2 turkey"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1205",
+                        "channel_href": "/watch.php?id=1205",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -618,6 +667,13 @@
                         "channel_href": "/watch.php?id=1",
                         "channel_title": "Thmanyah",
                         "data_ch": "thmanyah"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204",
+                        "channel_href": "/watch.php?id=1204",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "Fox Sports 2 USA",
@@ -1928,6 +1984,34 @@
             }
         ],
         "Snooker \ud83c\udfb1": [
+            {
+                "event": "\ud83c\udfb1 Championship League Snooker \u2013 Table 1",
+                "time": "12:00",
+                "time_visible": "12:00",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1295",
+                        "channel_href": "/watch.php?id=1295",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    }
+                ]
+            },
+            {
+                "event": "\ud83c\udfb1 Championship League Snooker \u2013 Table 2",
+                "time": "12:00",
+                "time_visible": "12:00",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1296",
+                        "channel_href": "/watch.php?id=1296",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    }
+                ]
+            },
             {
                 "event": "\ud83c\udfb1 Ultimate Pool Mixed Pairs | Finals Night",
                 "time": "18:00",
@@ -4294,6 +4378,20 @@
         ],
         "Darts \ud83c\udfaf": [
             {
+                "event": "\ud83c\udfaf PDC World Darts Championship",
+                "time": "12:40",
+                "time_visible": "12:40",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1298",
+                        "channel_href": "/watch.php?id=1298",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    }
+                ]
+            },
+            {
                 "event": "\ud83c\udfaf World Darts Championship \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f",
                 "time": "12:30",
                 "time_visible": "12:30",
@@ -4534,6 +4632,13 @@
                         "channel_href": "/watch.php?id=554",
                         "channel_title": "Sky Sports Racing UK",
                         "data_ch": "sky sports racing uk"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1297",
+                        "channel_href": "/watch.php?id=1297",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             }
@@ -4541,8 +4646,8 @@
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
                 "event": "Russia KHL/MHL",
-                "time": "11:03",
-                "time_visible": "11:03",
+                "time": "12:43",
+                "time_visible": "12:43",
                 "channels": [
                     {
                         "channel_name": "KHL TV",
@@ -4555,8 +4660,8 @@
             },
             {
                 "event": "Russia KHL/MHL",
-                "time": "11:03",
-                "time_visible": "11:03",
+                "time": "12:43",
+                "time_visible": "12:43",
                 "channels": [
                     {
                         "channel_name": "KHL Prime",
