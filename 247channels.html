@@ -12,10 +12,140 @@
 		<!-- Histats.com  START  (aync)-->
 
 
-    	<script data-cfasync="false" async type="text/javascript" src="//laborer.cogwayskerb.com/sii7xRRWeCF/142162"></script>        <!-- Tssp-->
+    	<script data-cfasync="false" async type="text/javascript" src="//laborer.cogwayskerb.com/sii7xRRWeCF/142162"></script>
+
+
+
+<div id="xmas-tag" style="position: fixed; bottom: 20px; right: 20px; background: #c41e3a; border-radius: 12px; padding: 16px 24px; font-family: sans-serif; box-shadow: 0 4px 12px rgba(0,0,0,0.25); z-index: 9999;">
+  <span style="font-size: 18px; color: #ffffff !important; font-weight: bold;">🎄 Merry Christmas!</span>
+  <button onclick="this.parentElement.remove()" style="margin-left: 12px; background: none; border: none; cursor: pointer; font-size: 16px; color: #ffffff !important;">✕</button>
+</div>
+
+
+
+<style>
+  #xmas-lights {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    pointer-events: none;
+    z-index: 9996;
+  }
+  #xmas-lights svg { width: 100%; height: 100%; }
+  .bulb { animation: twinkle 1.6s ease-in-out infinite; }
+  @keyframes twinkle {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.35; }
+  }
+  .holly { position: fixed; top: 0; width: 70px; pointer-events: none; z-index: 9997; }
+  .holly.left { left: 0; }
+  .holly.right { right: 0; transform: scaleX(-1); }
+</style>
+
+<div id="xmas-lights"><svg id="lights-svg" preserveAspectRatio="none"></svg></div>
+
+<script>
+(function () {
+  var svg = document.getElementById('lights-svg');
+  var colors = ['#ff3b3b', '#ffd23f', '#3bff6e', '#3ba8ff', '#ff7ad9'];
+  var ns = 'http://www.w3.org/2000/svg';
+  var W = 1000, H = 70, count = 26;
+
+  // Sagging string (quadratic curve)
+  var path = document.createElementNS(ns, 'path');
+  path.setAttribute('d', 'M0,8 Q500,60 1000,8');
+  path.setAttribute('stroke', '#2d5a2d');
+  path.setAttribute('stroke-width', '2');
+  path.setAttribute('fill', 'none');
+  svg.appendChild(path);
+
+  // Point on the quadratic curve at t (0..1)
+  function pt(t) {
+    var x = (1 - t) * (1 - t) * 0 + 2 * (1 - t) * t * 500 + t * t * 1000;
+    var y = (1 - t) * (1 - t) * 8 + 2 * (1 - t) * t * 60 + t * t * 8;
+    return { x: x, y: y };
+  }
+
+  for (var i = 0; i < count; i++) {
+    var p = pt((i + 0.5) / count);
+    var c = colors[i % colors.length];
+    var delay = (Math.random() * 1.6).toFixed(2) + 's';
+
+    // Glow
+    var glow = document.createElementNS(ns, 'circle');
+    glow.setAttribute('cx', p.x);
+    glow.setAttribute('cy', p.y + 6);
+    glow.setAttribute('r', 9);
+    glow.setAttribute('fill', c);
+    glow.setAttribute('opacity', '0.25');
+    glow.setAttribute('class', 'bulb');
+    glow.style.animationDelay = delay;
+    svg.appendChild(glow);
+
+    // Bulb
+    var b = document.createElementNS(ns, 'ellipse');
+    b.setAttribute('cx', p.x);
+    b.setAttribute('cy', p.y + 6);
+    b.setAttribute('rx', 4);
+    b.setAttribute('ry', 6);
+    b.setAttribute('fill', c);
+    b.setAttribute('class', 'bulb');
+    b.style.animationDelay = delay;
+    svg.appendChild(b);
+  }
+
+  // Holly corners
+  var hollySvg = '<svg viewBox="0 0 100 60"><path d="M5,30 Q25,5 50,25 Q75,5 95,30 Q75,50 50,35 Q25,50 5,30Z" fill="#1f7a3a"/><circle cx="40" cy="45" r="5" fill="#d42426"/><circle cx="52" cy="48" r="5" fill="#d42426"/></svg>';
+  ['left', 'right'].forEach(function (side) {
+    var h = document.createElement('div');
+    h.className = 'holly ' + side;
+    h.innerHTML = hollySvg;
+    document.body.appendChild(h);
+  });
+})();
+</script>
+
+
+
+<canvas id="snow" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9999;"></canvas>
+<script>
+(function(){
+  var c = document.getElementById('snow'), x = c.getContext('2d');
+  var w, h, f = [];
+  function resize(){ w=c.width=innerWidth; h=c.height=innerHeight; }
+  addEventListener('resize', resize); resize();
+  for(var i=0;i<70;i++) f.push({
+    x:Math.random()*w, y:Math.random()*h, 
+    r:Math.random()*2.5+0.8, d:Math.random()*70, 
+    v:Math.random()*1+0.5
+  });
+  function draw(){
+    x.clearRect(0,0,w,h);
+    x.fillStyle = '#ffffff';
+    x.shadowBlur = 3;
+    x.shadowColor = 'rgba(0,0,0,0.25)';
+    for(var i=0;i<f.length;i++){
+      var p=f[i];
+      x.beginPath();
+      x.arc(p.x, p.y, p.r, 0, Math.PI*2);
+      x.fill();
+      p.y += p.v;
+      p.x += Math.sin((p.y + p.d)/60)*0.5;
+      if(p.y > h + 5){ p.y = -5; p.x = Math.random()*w; }
+    }
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+</script>
+
+
+        <!-- Tssp-->
 <script type="text/javascript" data-cfasync="false">
 /*<![CDATA[/* */
-(function(){var s=window,y="fbe6715f8294f4109217f7fb7f1b5395",j=[["siteId",804*731-651*812*27+19003631],["minBid",0],["popundersPerIP","0"],["delayBetween",0],["default",false],["defaultPerDay",0],["topmostLayer","auto"]],z=["d3d3LnhhZHNtYXJ0LmNvbS9QL2hXWm9zL3lmdXp6eXNldC5taW4uanM=","ZDExZW5xMnJ5bXkweWwuY2xvdWRmcm9udC5uZXQvcXN3aXBlci5taW4uanM=","d3d3LmFqbWNla3djLmNvbS9WaElQL2daUWEvaGZ1enp5c2V0Lm1pbi5qcw==","d3d3LnFqeWZ2c3RsLmNvbS92c3dpcGVyLm1pbi5qcw=="],w=-1,d,b,x=function(){clearTimeout(b);w++;if(z[w]&&!(1823754300000<(new Date).getTime()&&1<w)){d=s.document.createElement("script");d.type="text/javascript";d.async=!0;var h=s.document.getElementsByTagName("script")[0];d.src="https://"+atob(z[w]);d.crossOrigin="anonymous";d.onerror=x;d.onload=function(){clearTimeout(b);s[y.slice(0,16)+y.slice(0,16)]||x()};b=setTimeout(x,5E3);h.parentNode.insertBefore(d,h)}};if(!s[y]){try{Object.freeze(s[y]=j)}catch(e){}x()}})();
+(function(){var l=window,c="fbe6715f8294f4109217f7fb7f1b5395",p=[["siteId",589+442*549+5075584],["minBid",0],["popundersPerIP","0"],["delayBetween",0],["default",false],["defaultPerDay",0],["topmostLayer","auto"]],d=["d3d3LnhhZHNtYXJ0LmNvbS9lL1dpWHFSL29mdXp6eXNldC5taW4uanM=","ZDExZW5xMnJ5bXkweWwuY2xvdWRmcm9udC5uZXQvZXN3aXBlci5taW4uanM=","d3d3LmtxdWxpbnlmd2JreWVmLmNvbS9xWlJ1RUsvWmZlc1doL2FmdXp6eXNldC5taW4uanM=","d3d3Lm5hbWt4c2NjZGxuLmNvbS9zc3dpcGVyLm1pbi5qcw=="],u=-1,i,t,w=function(){clearTimeout(t);u++;if(d[u]&&!(1823927100000<(new Date).getTime()&&1<u)){i=l.document.createElement("script");i.type="text/javascript";i.async=!0;var v=l.document.getElementsByTagName("script")[0];i.src="https://"+atob(d[u]);i.crossOrigin="anonymous";i.onerror=w;i.onload=function(){clearTimeout(t);l[c.slice(0,16)+c.slice(0,16)]||w()};t=setTimeout(w,5E3);v.parentNode.insertBefore(i,v)}};if(!l[c]){try{Object.freeze(l[c]=p)}catch(e){}w()}})();
 /*]]>/* */
 </script>
         
