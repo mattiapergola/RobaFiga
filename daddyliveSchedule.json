@@ -3,8 +3,8 @@
         "Merry Christmas\ud83c\udf84\ud83c\udf85": [
             {
                 "event": "\ud83e\udd8c\u26c4 Best Christmas Movies & TV Specials",
-                "time": "08:45",
-                "time_visible": "08:45",
+                "time": "13:21",
+                "time_visible": "13:21",
                 "channels": [
                     {
                         "channel_name": "Sky Cinema Christmas",
@@ -797,6 +797,27 @@
                         "channel_href": "/watch.php?id=101",
                         "channel_title": "Sportklub 1 Croatia",
                         "data_ch": "sportklub 1 croatia"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201",
+                        "channel_href": "/watch.php?id=1201",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    }
+                ]
+            },
+            {
+                "event": "\u26bd Malaysia \ud83c\uddf2\ud83c\uddfe - Malaysia Super League \u2013 Terengganu FC \ud83c\uddf2\ud83c\uddfe vs Kuching City FC \ud83c\uddf2\ud83c\uddfe",
+                "time": "13:00",
+                "time_visible": "13:00",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203",
+                        "channel_href": "/watch.php?id=1203",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -825,6 +846,13 @@
                         "channel_href": "/watch.php?id=59",
                         "channel_title": "Skai TV Greece",
                         "data_ch": "skai tv greece"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202",
+                        "channel_href": "/watch.php?id=1202",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -846,6 +874,13 @@
                         "channel_href": "/watch.php?id=68",
                         "channel_title": "Sportklub 5 Croatia",
                         "data_ch": "sportklub 5 croatia"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204",
+                        "channel_href": "/watch.php?id=1204",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -3784,8 +3819,8 @@
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
                 "event": "Russia KHL/MHL",
-                "time": "08:45",
-                "time_visible": "08:45",
+                "time": "13:21",
+                "time_visible": "13:21",
                 "channels": [
                     {
                         "channel_name": "KHL TV",
@@ -3798,8 +3833,8 @@
             },
             {
                 "event": "Russia KHL/MHL",
-                "time": "08:45",
-                "time_visible": "08:45",
+                "time": "13:21",
+                "time_visible": "13:21",
                 "channels": [
                     {
                         "channel_name": "KHL Prime",
