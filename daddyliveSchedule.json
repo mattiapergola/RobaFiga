@@ -3,8 +3,8 @@
         "Merry Christmas\ud83c\udf84\ud83c\udf85": [
             {
                 "event": "\ud83e\udd8c\u26c4 Best Christmas Movies & TV Specials",
-                "time": "11:58",
-                "time_visible": "11:58",
+                "time": "19:16",
+                "time_visible": "19:16",
                 "channels": [
                     {
                         "channel_name": "Sky Cinema Christmas",
@@ -704,6 +704,13 @@
                         "channel_href": "/watch.php?id=3",
                         "channel_title": "ON Sport Plus Egypt",
                         "data_ch": "on sport plus egypt"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1205",
+                        "channel_href": "/watch.php?id=1205",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -718,6 +725,13 @@
                         "channel_href": "/watch.php?id=600",
                         "channel_title": "Abu Dhabi Sports 1",
                         "data_ch": "abu dhabi sports 1"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1206",
+                        "channel_href": "/watch.php?id=1206",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -732,6 +746,13 @@
                         "channel_href": "/watch.php?id=1011",
                         "channel_title": "A Spor Turkey",
                         "data_ch": "a spor turkey"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1207",
+                        "channel_href": "/watch.php?id=1207",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "Arena 3 Premium Serbia",
@@ -776,6 +797,13 @@
                         "data_ch": "atv turkey"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1212",
+                        "channel_href": "/watch.php?id=1212",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
                         "channel_name": "Arena 2 Premium Serbia",
                         "channel_id": "135",
                         "channel_href": "/watch.php?id=135",
@@ -799,6 +827,20 @@
                 ]
             },
             {
+                "event": "\u26bd Tanzania Ligi Kuu Bara : Dodoma Jiji vs Young Africans",
+                "time": "17:30",
+                "time_visible": "17:30",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1211",
+                        "channel_href": "/watch.php?id=1211",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    }
+                ]
+            },
+            {
                 "event": "\u26bd Egyptian Premier League : Ceramica Cleopatra \ud83c\uddea\ud83c\uddec vs Al Ahly \ud83c\uddea\ud83c\uddec",
                 "time": "18:00",
                 "time_visible": "18:00",
@@ -809,6 +851,13 @@
                         "channel_href": "/watch.php?id=611",
                         "channel_title": "ON Sport 1 Egypt",
                         "data_ch": "on sport 1 egypt"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1214",
+                        "channel_href": "/watch.php?id=1214",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -823,6 +872,13 @@
                         "channel_href": "/watch.php?id=4",
                         "channel_title": "ON Sport Max Egypt",
                         "data_ch": "on sport max egypt"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1215",
+                        "channel_href": "/watch.php?id=1215",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -837,6 +893,13 @@
                         "channel_href": "/watch.php?id=5",
                         "channel_title": "Arryadia",
                         "data_ch": "arryadia"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1213",
+                        "channel_href": "/watch.php?id=1213",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             }
@@ -990,6 +1053,13 @@
                         "data_ch": "dazn uk"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1210",
+                        "channel_href": "/watch.php?id=1210",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
                         "channel_name": "DAZN UK",
                         "channel_id": "8",
                         "channel_href": "/watch.php?id=8",
@@ -1016,6 +1086,55 @@
                         "channel_href": "/watch.php?id=11",
                         "channel_title": "DAZN UK",
                         "data_ch": "dazn uk"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5011",
+                        "channel_href": "/watch.php?id=5011",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5040",
+                        "channel_href": "/watch.php?id=5040",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream (FR)",
+                        "channel_id": "5041",
+                        "channel_href": "/watch.php?id=5041",
+                        "channel_title": "Backup Stream (FR)",
+                        "data_ch": "backup stream (fr)"
+                    },
+                    {
+                        "channel_name": "Backup Stream (DE)",
+                        "channel_id": "5042",
+                        "channel_href": "/watch.php?id=5042",
+                        "channel_title": "Backup Stream (DE)",
+                        "data_ch": "backup stream (de)"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2002",
+                        "channel_href": "/watch.php?id=2002",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "6001",
+                        "channel_href": "/watch.php?id=6001",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "3001",
+                        "channel_href": "/watch.php?id=3001",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
                     }
                 ]
             }
@@ -1359,8 +1478,8 @@
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
                 "event": "Russia KHL/MHL",
-                "time": "11:58",
-                "time_visible": "11:58",
+                "time": "19:16",
+                "time_visible": "19:16",
                 "channels": [
                     {
                         "channel_name": "KHL TV",
@@ -1373,8 +1492,8 @@
             },
             {
                 "event": "Russia KHL/MHL",
-                "time": "11:58",
-                "time_visible": "11:58",
+                "time": "19:16",
+                "time_visible": "19:16",
                 "channels": [
                     {
                         "channel_name": "KHL Prime",
