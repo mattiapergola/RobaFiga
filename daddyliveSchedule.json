@@ -990,6 +990,20 @@
                 ]
             },
             {
+                "event": "\u26bd Tanzania FA Cup : Simba SC vs Cosmopolitan",
+                "time": "17:00",
+                "time_visible": "17:00",
+                "channels": [
+                    {
+                        "channel_name": "Azam Sports",
+                        "channel_id": "1201",
+                        "channel_href": "/watch.php?id=1201",
+                        "channel_title": "Azam Sports",
+                        "data_ch": "azam sports"
+                    }
+                ]
+            },
+            {
                 "event": "\u26bd Egyptian Premier League : El Qanah \ud83c\uddea\ud83c\uddec vs Petrojet \ud83c\uddea\ud83c\uddec",
                 "time": "18:00",
                 "time_visible": "18:00",
@@ -1445,6 +1459,20 @@
                         "channel_href": "/watch.php?id=1100",
                         "channel_title": "Tennis HD Stream",
                         "data_ch": "tennis hd stream"
+                    },
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1507",
+                        "channel_href": "/watch.php?id=1507",
+                        "channel_title": "Tennis Stream",
+                        "data_ch": "tennis stream"
+                    },
+                    {
+                        "channel_name": "Tennis SD Stream",
+                        "channel_id": "1298",
+                        "channel_href": "/watch.php?id=1298",
+                        "channel_title": "Tennis SD Stream",
+                        "data_ch": "tennis sd stream"
                     }
                 ]
             },
@@ -1459,6 +1487,20 @@
                         "channel_href": "/watch.php?id=1101",
                         "channel_title": "Tennis HD Stream",
                         "data_ch": "tennis hd stream"
+                    },
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1507",
+                        "channel_href": "/watch.php?id=1507",
+                        "channel_title": "Tennis Stream",
+                        "data_ch": "tennis stream"
+                    },
+                    {
+                        "channel_name": "Tennis SD Stream",
+                        "channel_id": "1298",
+                        "channel_href": "/watch.php?id=1298",
+                        "channel_title": "Tennis SD Stream",
+                        "data_ch": "tennis sd stream"
                     }
                 ]
             }
@@ -1533,6 +1575,13 @@
                         "channel_href": "/watch.php?id=70",
                         "channel_title": "Sky Sports Golf UK",
                         "data_ch": "sky sports golf uk"
+                    },
+                    {
+                        "channel_name": "Channel 5 UK",
+                        "channel_id": "355",
+                        "channel_href": "/watch.php?id=355",
+                        "channel_title": "Channel 5 UK",
+                        "data_ch": "channel 5 uk"
                     }
                 ]
             },
@@ -3650,8 +3699,8 @@
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
                 "event": "Russia KHL/MHL",
-                "time": "11:22",
-                "time_visible": "11:22",
+                "time": "17:32",
+                "time_visible": "17:32",
                 "channels": [
                     {
                         "channel_name": "KHL TV",
@@ -3664,8 +3713,8 @@
             },
             {
                 "event": "Russia KHL/MHL",
-                "time": "11:22",
-                "time_visible": "11:22",
+                "time": "17:32",
+                "time_visible": "17:32",
                 "channels": [
                     {
                         "channel_name": "KHL Prime",
