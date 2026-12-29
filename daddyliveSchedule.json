@@ -1,5 +1,28 @@
 {
     "Tuesday 29th Dec 2026": {
+        "PPV Events": [
+            {
+                "event": "\ud83c\udfc1 2027 Tulsa Shootout",
+                "time": "14:30",
+                "time_visible": "14:30",
+                "channels": [
+                    {
+                        "channel_name": "FloRacing",
+                        "channel_id": "201",
+                        "channel_href": "/watch.php?id=201",
+                        "channel_title": "FloRacing",
+                        "data_ch": "floracing"
+                    },
+                    {
+                        "channel_name": "FloRacing",
+                        "channel_id": "5001",
+                        "channel_href": "/watch.php?id=5001",
+                        "channel_title": "FloRacing",
+                        "data_ch": "floracing"
+                    }
+                ]
+            }
+        ],
         "Upcoming Events": [
             {
                 "event": "\ud83c\udfbe\ud83c\udde6\ud83c\uddfa Brisbane International | Brisbane, Australia | 3\u201310 January 2027",
@@ -1461,6 +1484,13 @@
                         "channel_href": "/watch.php?id=611",
                         "channel_title": "ON Sport 1 Egypt",
                         "data_ch": "on sport 1 egypt"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202",
+                        "channel_href": "/watch.php?id=1202",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -1475,6 +1505,27 @@
                         "channel_href": "/watch.php?id=29",
                         "channel_title": "ON Sport Max Egypt",
                         "data_ch": "on sport max egypt"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203",
+                        "channel_href": "/watch.php?id=1203",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    }
+                ]
+            },
+            {
+                "event": "\u26bd Saudi Arabia \ud83c\uddf8\ud83c\udde6 - Saudi First Division League \u2013 Al-Wehda FC \ud83c\uddf8\ud83c\udde6 vs Jeddah Club \ud83c\uddf8\ud83c\udde6",
+                "time": "15:25",
+                "time_visible": "15:25",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204",
+                        "channel_href": "/watch.php?id=1204",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -1489,6 +1540,13 @@
                         "channel_href": "/watch.php?id=600",
                         "channel_title": "Abu Dhabi Sports 1",
                         "data_ch": "abu dhabi sports 1"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1205",
+                        "channel_href": "/watch.php?id=1205",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -2510,6 +2568,13 @@
                         "data_ch": "dazn uk"
                     },
                     {
+                        "channel_name": "Oktagon Eng Feed",
+                        "channel_id": "5004",
+                        "channel_href": "/watch.php?id=5004",
+                        "channel_title": "Oktagon Eng Feed",
+                        "data_ch": "oktagon eng feed"
+                    },
+                    {
                         "channel_name": "TVP Sport Poland",
                         "channel_id": "128",
                         "channel_href": "/watch.php?id=128",
@@ -2522,11 +2587,32 @@
                         "channel_href": "/watch.php?id=627",
                         "channel_title": "MagentaSport 6 Greece",
                         "data_ch": "magentasport 6 greece"
+                    },
+                    {
+                        "channel_name": "RTL+",
+                        "channel_id": "194",
+                        "channel_href": "/watch.php?id=194",
+                        "channel_title": "RTL+",
+                        "data_ch": "rtl+"
+                    },
+                    {
+                        "channel_name": "JOJ Play",
+                        "channel_id": "5002",
+                        "channel_href": "/watch.php?id=5002",
+                        "channel_title": "JOJ Play",
+                        "data_ch": "joj play"
+                    },
+                    {
+                        "channel_name": "No Cmmentary Feed",
+                        "channel_id": "5003",
+                        "channel_href": "/watch.php?id=5003",
+                        "channel_title": "No Cmmentary Feed",
+                        "data_ch": "no cmmentary feed"
                     }
                 ]
             },
             {
-                "event": "\ud83e\udd4b CFFC BJJ 19",
+                "event": "\ud83e\udd4b Cage Fury Fighting Championships : CFFC: BJJ 19",
                 "time": "02:00",
                 "time_visible": "02:00",
                 "channels": [
@@ -5998,8 +6084,8 @@
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
                 "event": "Russia KHL/MHL",
-                "time": "11:58",
-                "time_visible": "11:58",
+                "time": "15:19",
+                "time_visible": "15:19",
                 "channels": [
                     {
                         "channel_name": "KHL TV",
@@ -6012,8 +6098,8 @@
             },
             {
                 "event": "Russia KHL/MHL",
-                "time": "11:58",
-                "time_visible": "11:58",
+                "time": "15:19",
+                "time_visible": "15:19",
                 "channels": [
                     {
                         "channel_name": "KHL Prime",
@@ -6247,6 +6333,13 @@
                         "channel_href": "/watch.php?id=47",
                         "channel_title": "Polsat Sport 1 Poland",
                         "data_ch": "polsat sport 1 poland"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201",
+                        "channel_href": "/watch.php?id=1201",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
