@@ -1,5 +1,28 @@
 {
     "Wednesday 30th Dec 2026": {
+        "PPV Events": [
+            {
+                "event": "\ud83c\udfc1 Tulsa Shootout",
+                "time": "17:30",
+                "time_visible": "17:30",
+                "channels": [
+                    {
+                        "channel_name": "Floracing PPV",
+                        "channel_id": "201",
+                        "channel_href": "/watch.php?id=201",
+                        "channel_title": "Floracing PPV",
+                        "data_ch": "floracing ppv"
+                    },
+                    {
+                        "channel_name": "Floracing PPV",
+                        "channel_id": "5040",
+                        "channel_href": "/watch.php?id=5040",
+                        "channel_title": "Floracing PPV",
+                        "data_ch": "floracing ppv"
+                    }
+                ]
+            }
+        ],
         "Upcoming Events": [
             {
                 "event": "\ud83c\udfbe\ud83c\udde6\ud83c\uddfa Brisbane International | Brisbane, Australia | 3\u201310 January 2027",
@@ -520,6 +543,13 @@
                         "channel_href": "/watch.php?id=105",
                         "channel_title": "SPFL Feed",
                         "data_ch": "spfl feed"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1244",
+                        "channel_href": "/watch.php?id=1244",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -534,6 +564,13 @@
                         "channel_href": "/watch.php?id=106",
                         "channel_title": "SPFL Feed",
                         "data_ch": "spfl feed"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1241",
+                        "channel_href": "/watch.php?id=1241",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -548,6 +585,13 @@
                         "channel_href": "/watch.php?id=107",
                         "channel_title": "SPFL Feed",
                         "data_ch": "spfl feed"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1240",
+                        "channel_href": "/watch.php?id=1240",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -562,6 +606,13 @@
                         "channel_href": "/watch.php?id=108",
                         "channel_title": "SPFL Feed",
                         "data_ch": "spfl feed"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1242",
+                        "channel_href": "/watch.php?id=1242",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -576,6 +627,13 @@
                         "channel_href": "/watch.php?id=109",
                         "channel_title": "SPFL Feed",
                         "data_ch": "spfl feed"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1243",
+                        "channel_href": "/watch.php?id=1243",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             }
@@ -736,18 +794,6 @@
                 ]
             },
             {
-                "event": "\u26bd Saudi Arabia - Division 1 : Al Adalh \ud83c\uddf8\ud83c\udde6 vs Al Zulfi \ud83c\uddf8\ud83c\udde6",
-                "time": "14:40",
-                "time_visible": "14:40",
-                "channels": []
-            },
-            {
-                "event": "\u26bd Congo - Linafoot : CARA Brazzaville \ud83c\udde8\ud83c\uddec vs Ot\u00f4ho d'Oyo \ud83c\udde8\ud83c\uddec",
-                "time": "15:00",
-                "time_visible": "15:00",
-                "channels": []
-            },
-            {
                 "event": "\u26bd UAE Pro League : Al Jazira \ud83c\udde6\ud83c\uddea vs Bani Yas \ud83c\udde6\ud83c\uddea",
                 "time": "15:45",
                 "time_visible": "15:45",
@@ -776,6 +822,20 @@
                 ]
             },
             {
+                "event": "\u26bd Israel Ligat ha'Al : Hapoel Haifa vs Netanya",
+                "time": "17:45",
+                "time_visible": "17:45",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1212",
+                        "channel_href": "/watch.php?id=1212",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    }
+                ]
+            },
+            {
                 "event": "\u26bd Israel - Ligat Ha'Al : Hapoel Ramat Gan \ud83c\uddee\ud83c\uddf1 vs Hapoel Tel Aviv \ud83c\uddee\ud83c\uddf1",
                 "time": "18:00",
                 "time_visible": "18:00",
@@ -786,6 +846,13 @@
                         "channel_href": "/watch.php?id=143",
                         "channel_title": "Sport 4 Israel",
                         "data_ch": "sport 4 israel"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1213",
+                        "channel_href": "/watch.php?id=1213",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -800,6 +867,13 @@
                         "channel_href": "/watch.php?id=380",
                         "channel_title": "Benfica TV Portugal",
                         "data_ch": "benfica tv portugal"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1222",
+                        "channel_href": "/watch.php?id=1222",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -814,6 +888,27 @@
                         "channel_href": "/watch.php?id=291",
                         "channel_title": "Sport TV6 Portugal",
                         "data_ch": "sport tv6 portugal"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1221",
+                        "channel_href": "/watch.php?id=1221",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    }
+                ]
+            },
+            {
+                "event": "\u26bd Morocco Botola Pro : Wydad AC vs FAR Rabat",
+                "time": "18:00",
+                "time_visible": "18:00",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1220",
+                        "channel_href": "/watch.php?id=1220",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -828,6 +923,13 @@
                         "channel_href": "/watch.php?id=454",
                         "channel_title": "Sport TV3 Portugal",
                         "data_ch": "sport tv3 portugal"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1252",
+                        "channel_href": "/watch.php?id=1252",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -842,6 +944,13 @@
                         "channel_href": "/watch.php?id=144",
                         "channel_title": "Sport 5 Israel",
                         "data_ch": "sport 5 israel"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1223",
+                        "channel_href": "/watch.php?id=1223",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -870,6 +979,13 @@
                         "channel_href": "/watch.php?id=1",
                         "channel_title": "Hub Premier 1",
                         "data_ch": "hub premier 1"
+                    },
+                    {
+                        "channel_name": "Peacock Goal Rush",
+                        "channel_id": "172",
+                        "channel_href": "/watch.php?id=172",
+                        "channel_title": "Peacock Goal Rush",
+                        "data_ch": "peacock goal rush"
                     },
                     {
                         "channel_name": "Sky Sport 8 NZ",
@@ -919,6 +1035,20 @@
                         "channel_href": "/watch.php?id=433",
                         "channel_title": "Arena Sport 2 Croatia",
                         "data_ch": "arena sport 2 croatia"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5020",
+                        "channel_href": "/watch.php?id=5020",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2007",
+                        "channel_href": "/watch.php?id=2007",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
                     }
                 ]
             },
@@ -933,6 +1063,13 @@
                         "channel_href": "/watch.php?id=2",
                         "channel_title": "Hub Premier",
                         "data_ch": "hub premier"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1238",
+                        "channel_href": "/watch.php?id=1238",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "Peacock USA",
@@ -1010,6 +1147,48 @@
                         "channel_href": "/watch.php?id=97",
                         "channel_title": "beIN Sports HD 7",
                         "data_ch": "bein sports hd 7"
+                    },
+                    {
+                        "channel_name": "Sky Sports Tennis UK",
+                        "channel_id": "3006",
+                        "channel_href": "/watch.php?id=3006",
+                        "channel_title": "Sky Sports Tennis UK",
+                        "data_ch": "sky sports tennis uk"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5012",
+                        "channel_href": "/watch.php?id=5012",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5043",
+                        "channel_href": "/watch.php?id=5043",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5032",
+                        "channel_href": "/watch.php?id=5032",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4001",
+                        "channel_href": "/watch.php?id=4001",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2002",
+                        "channel_href": "/watch.php?id=2002",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
                     }
                 ]
             },
@@ -1024,6 +1203,13 @@
                         "channel_href": "/watch.php?id=3",
                         "channel_title": "Hub Premier",
                         "data_ch": "hub premier"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1237",
+                        "channel_href": "/watch.php?id=1237",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "Peacock USA",
@@ -1101,6 +1287,48 @@
                         "channel_href": "/watch.php?id=96",
                         "channel_title": "beIN Sports HD 6",
                         "data_ch": "bein sports hd 6"
+                    },
+                    {
+                        "channel_name": "Sky Sports Golf UK",
+                        "channel_id": "3007",
+                        "channel_href": "/watch.php?id=3007",
+                        "channel_title": "Sky Sports Golf UK",
+                        "data_ch": "sky sports golf uk"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5013",
+                        "channel_href": "/watch.php?id=5013",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5044",
+                        "channel_href": "/watch.php?id=5044",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5033",
+                        "channel_href": "/watch.php?id=5033",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4005",
+                        "channel_href": "/watch.php?id=4005",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2003",
+                        "channel_href": "/watch.php?id=2003",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
                     }
                 ]
             },
@@ -1115,6 +1343,13 @@
                         "channel_href": "/watch.php?id=4",
                         "channel_title": "Hub Premier 2",
                         "data_ch": "hub premier 2"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1235",
+                        "channel_href": "/watch.php?id=1235",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "Peacock USA",
@@ -1304,6 +1539,55 @@
                         "channel_href": "/watch.php?id=142",
                         "channel_title": "Sport 3 Israel",
                         "data_ch": "sport 3 israel"
+                    },
+                    {
+                        "channel_name": "Sky Sports Football UK",
+                        "channel_id": "3005",
+                        "channel_href": "/watch.php?id=3005",
+                        "channel_title": "Sky Sports Football UK",
+                        "data_ch": "sky sports football uk"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5014",
+                        "channel_href": "/watch.php?id=5014",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5045",
+                        "channel_href": "/watch.php?id=5045",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream UHD",
+                        "channel_id": "5046",
+                        "channel_href": "/watch.php?id=5046",
+                        "channel_title": "Backup Stream UHD",
+                        "data_ch": "backup stream uhd"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5030",
+                        "channel_href": "/watch.php?id=5030",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4004",
+                        "channel_href": "/watch.php?id=4004",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2004",
+                        "channel_href": "/watch.php?id=2004",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
                     }
                 ]
             },
@@ -1318,6 +1602,13 @@
                         "channel_href": "/watch.php?id=5",
                         "channel_title": "Hub Premier 5",
                         "data_ch": "hub premier 5"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1234",
+                        "channel_href": "/watch.php?id=1234",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "Peacock USA",
@@ -1458,6 +1749,55 @@
                         "channel_href": "/watch.php?id=141",
                         "channel_title": "Sport 2 Israel",
                         "data_ch": "sport 2 israel"
+                    },
+                    {
+                        "channel_name": "Sky Sports Main Event",
+                        "channel_id": "3001",
+                        "channel_href": "/watch.php?id=3001",
+                        "channel_title": "Sky Sports Main Event",
+                        "data_ch": "sky sports main event"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5015",
+                        "channel_href": "/watch.php?id=5015",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5047",
+                        "channel_href": "/watch.php?id=5047",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream UHD",
+                        "channel_id": "5048",
+                        "channel_href": "/watch.php?id=5048",
+                        "channel_title": "Backup Stream UHD",
+                        "data_ch": "backup stream uhd"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5031",
+                        "channel_href": "/watch.php?id=5031",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4003",
+                        "channel_href": "/watch.php?id=4003",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2005",
+                        "channel_href": "/watch.php?id=2005",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
                     }
                 ]
             },
@@ -1472,6 +1812,13 @@
                         "channel_href": "/watch.php?id=6",
                         "channel_title": "Hub Premier 4",
                         "data_ch": "hub premier 4"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1236",
+                        "channel_href": "/watch.php?id=1236",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "Peacock USA",
@@ -1591,6 +1938,48 @@
                         "channel_href": "/watch.php?id=95",
                         "channel_title": "beIN Sports HD 5",
                         "data_ch": "bein sports hd 5"
+                    },
+                    {
+                        "channel_name": "Hub Premier 4",
+                        "channel_id": "3004",
+                        "channel_href": "/watch.php?id=3004",
+                        "channel_title": "Hub Premier 4",
+                        "data_ch": "hub premier 4"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5016",
+                        "channel_href": "/watch.php?id=5016",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5049",
+                        "channel_href": "/watch.php?id=5049",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5034",
+                        "channel_href": "/watch.php?id=5034",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4002",
+                        "channel_href": "/watch.php?id=4002",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2006",
+                        "channel_href": "/watch.php?id=2006",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
                     }
                 ]
             },
@@ -1605,6 +1994,13 @@
                         "channel_href": "/watch.php?id=451",
                         "channel_title": "Viaplay Sports 1 UK",
                         "data_ch": "viaplay sports 1 uk"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1239",
+                        "channel_href": "/watch.php?id=1239",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "Premier Sports 1 Ireland",
@@ -1682,6 +2078,34 @@
                         "channel_href": "/watch.php?id=622",
                         "channel_title": "MagentaSport 1 Greece",
                         "data_ch": "magentasport 1 greece"
+                    },
+                    {
+                        "channel_name": "Viaplay Sports 1 UK",
+                        "channel_id": "3008",
+                        "channel_href": "/watch.php?id=3008",
+                        "channel_title": "Viaplay Sports 1 UK",
+                        "data_ch": "viaplay sports 1 uk"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5050",
+                        "channel_href": "/watch.php?id=5050",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    }
+                ]
+            },
+            {
+                "event": "\u26bd Morocco Botola Pro : Difaa El Jadidi vs Maghreb Fez",
+                "time": "20:00",
+                "time_visible": "20:00",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1226",
+                        "channel_href": "/watch.php?id=1226",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -1696,6 +2120,13 @@
                         "channel_href": "/watch.php?id=7",
                         "channel_title": "Hub Premier 6",
                         "data_ch": "hub premier 6"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1245",
+                        "channel_href": "/watch.php?id=1245",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "USA Network",
@@ -1864,6 +2295,62 @@
                         "channel_href": "/watch.php?id=143",
                         "channel_title": "Sport 4 Israel",
                         "data_ch": "sport 4 israel"
+                    },
+                    {
+                        "channel_name": "USA Network",
+                        "channel_id": "3010",
+                        "channel_href": "/watch.php?id=3010",
+                        "channel_title": "USA Network",
+                        "data_ch": "usa network"
+                    },
+                    {
+                        "channel_name": "Sky Sports Premier League UK",
+                        "channel_id": "3002",
+                        "channel_href": "/watch.php?id=3002",
+                        "channel_title": "Sky Sports Premier League UK",
+                        "data_ch": "sky sports premier league uk"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5017",
+                        "channel_href": "/watch.php?id=5017",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5051",
+                        "channel_href": "/watch.php?id=5051",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream UHD",
+                        "channel_id": "5052",
+                        "channel_href": "/watch.php?id=5052",
+                        "channel_title": "Backup Stream UHD",
+                        "data_ch": "backup stream uhd"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5035",
+                        "channel_href": "/watch.php?id=5035",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4007",
+                        "channel_href": "/watch.php?id=4007",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2008",
+                        "channel_href": "/watch.php?id=2008",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
                     }
                 ]
             },
@@ -1878,6 +2365,13 @@
                         "channel_href": "/watch.php?id=8",
                         "channel_title": "Hub Premier 3",
                         "data_ch": "hub premier 3"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1246",
+                        "channel_href": "/watch.php?id=1246",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "Peacock USA",
@@ -1990,6 +2484,48 @@
                         "channel_href": "/watch.php?id=90",
                         "channel_title": "beIN Sports MENA English 2",
                         "data_ch": "bein sports mena english 2"
+                    },
+                    {
+                        "channel_name": "Sky Sports Cricket UK",
+                        "channel_id": "3003",
+                        "channel_href": "/watch.php?id=3003",
+                        "channel_title": "Sky Sports Cricket UK",
+                        "data_ch": "sky sports cricket uk"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5018",
+                        "channel_href": "/watch.php?id=5018",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream UHD",
+                        "channel_id": "5053",
+                        "channel_href": "/watch.php?id=5053",
+                        "channel_title": "Backup Stream UHD",
+                        "data_ch": "backup stream uhd"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5036",
+                        "channel_href": "/watch.php?id=5036",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4006",
+                        "channel_href": "/watch.php?id=4006",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2009",
+                        "channel_href": "/watch.php?id=2009",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
                     }
                 ]
             },
@@ -2002,6 +2538,20 @@
                         "channel_name": "Sport TV1 Portugal",
                         "channel_id": "49",
                         "channel_href": "/watch.php?id=49",
+                        "channel_title": "Sport TV1 Portugal",
+                        "data_ch": "sport tv1 portugal"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1251",
+                        "channel_href": "/watch.php?id=1251",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
+                        "channel_name": "Sport TV1 Portugal",
+                        "channel_id": "3021",
+                        "channel_href": "/watch.php?id=3021",
                         "channel_title": "Sport TV1 Portugal",
                         "data_ch": "sport tv1 portugal"
                     }
@@ -2183,6 +2733,20 @@
                         "channel_href": "/watch.php?id=1100",
                         "channel_title": "Tennis HD Stream",
                         "data_ch": "tennis hd stream"
+                    },
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1507",
+                        "channel_href": "/watch.php?id=1507",
+                        "channel_title": "Tennis Stream",
+                        "data_ch": "tennis stream"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1296",
+                        "channel_href": "/watch.php?id=1296",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             },
@@ -2197,6 +2761,20 @@
                         "channel_href": "/watch.php?id=1101",
                         "channel_title": "Tennis HD Stream",
                         "data_ch": "tennis hd stream"
+                    },
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1507",
+                        "channel_href": "/watch.php?id=1507",
+                        "channel_title": "Tennis Stream",
+                        "data_ch": "tennis stream"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1296",
+                        "channel_href": "/watch.php?id=1296",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     }
                 ]
             }
@@ -2338,6 +2916,13 @@
                         "channel_href": "/watch.php?id=44",
                         "channel_title": "ESPN USA",
                         "data_ch": "espn usa"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1225",
+                        "channel_href": "/watch.php?id=1225",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "TSN3",
@@ -2710,6 +3295,13 @@
                         "data_ch": "nova sports 4 greece"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1211",
+                        "channel_href": "/watch.php?id=1211",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
                         "channel_name": "Sport TV3 Portugal",
                         "channel_id": "454",
                         "channel_href": "/watch.php?id=454",
@@ -2775,6 +3367,13 @@
                         "data_ch": "magenta sport 303"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1210",
+                        "channel_href": "/watch.php?id=1210",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
                         "channel_name": "M+ Baloncesto Spain",
                         "channel_id": "25",
                         "channel_href": "/watch.php?id=25",
@@ -2829,6 +3428,13 @@
                         "channel_href": "/watch.php?id=145",
                         "channel_title": "5 PLUS Israel",
                         "data_ch": "5 plus israel"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 303",
+                        "channel_id": "3011",
+                        "channel_href": "/watch.php?id=3011",
+                        "channel_title": "Magenta Sport 303",
+                        "data_ch": "magenta sport 303"
                     }
                 ]
             },
@@ -2843,6 +3449,13 @@
                         "channel_href": "/watch.php?id=21",
                         "channel_title": "Magenta Sport 306",
                         "data_ch": "magenta sport 306"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1228",
+                        "channel_href": "/watch.php?id=1228",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "M+ Baloncesto 4 Spain",
@@ -2901,6 +3514,13 @@
                         "data_ch": "magenta sport 305"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1229",
+                        "channel_href": "/watch.php?id=1229",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
                         "channel_name": "M+ Baloncesto 5 Spain",
                         "channel_id": "27",
                         "channel_href": "/watch.php?id=27",
@@ -2920,6 +3540,13 @@
                         "channel_href": "/watch.php?id=943",
                         "channel_title": "Arena Sport 8 Serbia",
                         "data_ch": "arena sport 8 serbia"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 305",
+                        "channel_id": "3013",
+                        "channel_href": "/watch.php?id=3013",
+                        "channel_title": "Magenta Sport 305",
+                        "data_ch": "magenta sport 305"
                     }
                 ]
             },
@@ -2934,6 +3561,13 @@
                         "channel_href": "/watch.php?id=23",
                         "channel_title": "Magenta Sport 318",
                         "data_ch": "magenta sport 318"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1230",
+                        "channel_href": "/watch.php?id=1230",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "M+ Baloncesto 2 Spain",
@@ -2955,6 +3589,13 @@
                         "channel_href": "/watch.php?id=942",
                         "channel_title": "Arena Sport 7 Serbia",
                         "data_ch": "arena sport 7 serbia"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 318",
+                        "channel_id": "3014",
+                        "channel_href": "/watch.php?id=3014",
+                        "channel_title": "Magenta Sport 318",
+                        "data_ch": "magenta sport 318"
                     }
                 ]
             },
@@ -2969,6 +3610,13 @@
                         "channel_href": "/watch.php?id=24",
                         "channel_title": "Magenta Sport 307",
                         "data_ch": "magenta sport 307"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1231",
+                        "channel_href": "/watch.php?id=1231",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "M+ Baloncesto 3 Spain",
@@ -3018,6 +3666,27 @@
                         "channel_href": "/watch.php?id=145",
                         "channel_title": "5 PLUS Israel",
                         "data_ch": "5 plus israel"
+                    }
+                ]
+            },
+            {
+                "event": "\ud83c\udfc0 EuroLeague : Lyon Villeurbanne vs Olympiakos Piraus",
+                "time": "19:45",
+                "time_visible": "19:45",
+                "channels": [
+                    {
+                        "channel_name": "Magenta Sport",
+                        "channel_id": "3012",
+                        "channel_href": "/watch.php?id=3012",
+                        "channel_title": "Magenta Sport",
+                        "data_ch": "magenta sport"
+                    },
+                    {
+                        "channel_name": "Nova Sports Prime Greece",
+                        "channel_id": "3023",
+                        "channel_href": "/watch.php?id=3023",
+                        "channel_title": "Nova Sports Prime Greece",
+                        "data_ch": "nova sports prime greece"
                     }
                 ]
             }
@@ -5036,6 +5705,27 @@
                         "channel_href": "/watch.php?id=940",
                         "channel_title": "Arena Sport 5 Serbia",
                         "data_ch": "arena sport 5 serbia"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5041",
+                        "channel_href": "/watch.php?id=5041",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2001",
+                        "channel_href": "/watch.php?id=2001",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5011",
+                        "channel_href": "/watch.php?id=5011",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
                     }
                 ]
             },
@@ -5050,6 +5740,27 @@
                         "channel_href": "/watch.php?id=60",
                         "channel_title": "Sky Sports F1 UK",
                         "data_ch": "sky sports f1 uk"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1295",
+                        "channel_href": "/watch.php?id=1295",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
+                        "channel_name": "PDC TV HD",
+                        "channel_id": "5000",
+                        "channel_href": "/watch.php?id=5000",
+                        "channel_title": "PDC TV HD",
+                        "data_ch": "pdc tv hd"
+                    },
+                    {
+                        "channel_name": "PDC TV SD",
+                        "channel_id": "5001",
+                        "channel_href": "/watch.php?id=5001",
+                        "channel_title": "PDC TV SD",
+                        "data_ch": "pdc tv sd"
                     },
                     {
                         "channel_name": "Sky Sports Main Event",
@@ -5120,6 +5831,27 @@
                         "channel_href": "/watch.php?id=940",
                         "channel_title": "Arena Sport 5 Serbia",
                         "data_ch": "arena sport 5 serbia"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5041",
+                        "channel_href": "/watch.php?id=5041",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2001",
+                        "channel_href": "/watch.php?id=2001",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5011",
+                        "channel_href": "/watch.php?id=5011",
+                        "channel_title": "Backup Stream",
+                        "data_ch": "backup stream"
                     }
                 ]
             }
@@ -5219,8 +5951,8 @@
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
                 "event": "Russia KHL/MHL",
-                "time": "12:50",
-                "time_visible": "12:50",
+                "time": "19:17",
+                "time_visible": "19:17",
                 "channels": [
                     {
                         "channel_name": "KHL TV",
@@ -5233,8 +5965,8 @@
             },
             {
                 "event": "Russia KHL/MHL",
-                "time": "12:50",
-                "time_visible": "12:50",
+                "time": "19:17",
+                "time_visible": "19:17",
                 "channels": [
                     {
                         "channel_name": "KHL Prime",
@@ -5307,6 +6039,13 @@
                         "channel_href": "/watch.php?id=1028",
                         "channel_title": "Oneplay Sport 2 CZ",
                         "data_ch": "oneplay sport 2 cz"
+                    },
+                    {
+                        "channel_name": "Oneplay Sport 2 CZ",
+                        "channel_id": "3045",
+                        "channel_href": "/watch.php?id=3045",
+                        "channel_title": "Oneplay Sport 2 CZ",
+                        "data_ch": "oneplay sport 2 cz"
                     }
                 ]
             },
@@ -5363,6 +6102,13 @@
                         "channel_href": "/watch.php?id=1053",
                         "channel_title": "OnePlay MD6 CZ",
                         "data_ch": "oneplay md6 cz"
+                    },
+                    {
+                        "channel_name": "OnePlay MD6 CZ",
+                        "channel_id": "3046",
+                        "channel_href": "/watch.php?id=3046",
+                        "channel_title": "OnePlay MD6 CZ",
+                        "data_ch": "oneplay md6 cz"
                     }
                 ]
             },
@@ -5375,6 +6121,13 @@
                         "channel_name": "OnePlay MD5 CZ",
                         "channel_id": "1042",
                         "channel_href": "/watch.php?id=1042",
+                        "channel_title": "OnePlay MD5 CZ",
+                        "data_ch": "oneplay md5 cz"
+                    },
+                    {
+                        "channel_name": "OnePlay MD5 CZ",
+                        "channel_id": "3047",
+                        "channel_href": "/watch.php?id=3047",
                         "channel_title": "OnePlay MD5 CZ",
                         "data_ch": "oneplay md5 cz"
                     }
@@ -5475,6 +6228,13 @@
                         "channel_href": "/watch.php?id=29",
                         "channel_title": "Magenta Sport 301",
                         "data_ch": "magenta sport 301"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 301",
+                        "channel_id": "3016",
+                        "channel_href": "/watch.php?id=3016",
+                        "channel_title": "Magenta Sport 301",
+                        "data_ch": "magenta sport 301"
                     }
                 ]
             },
@@ -5505,6 +6265,13 @@
                         "channel_href": "/watch.php?id=663",
                         "channel_title": "NHL Network USA",
                         "data_ch": "nhl network usa"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1224",
+                        "channel_href": "/watch.php?id=1224",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
                     },
                     {
                         "channel_name": "SVT24 Sweden",
@@ -5598,6 +6365,20 @@
                         "channel_href": "/watch.php?id=706",
                         "channel_title": "TV4 Sport Live 4 Sweden",
                         "data_ch": "tv4 sport live 4 sweden"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1215",
+                        "channel_href": "/watch.php?id=1215",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
+                        "channel_name": "TV4 Sport Live 4 Sweden",
+                        "channel_id": "3064",
+                        "channel_href": "/watch.php?id=3064",
+                        "channel_title": "TV4 Sport Live 4 Sweden",
+                        "data_ch": "tv4 sport live 4 sweden"
                     }
                 ]
             },
@@ -5612,6 +6393,20 @@
                         "channel_href": "/watch.php?id=707",
                         "channel_title": "TV4 Sportkanalen Sweden",
                         "data_ch": "tv4 sportkanalen sweden"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1218",
+                        "channel_href": "/watch.php?id=1218",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
+                        "channel_name": "TV4 Sportkanalen Sweden",
+                        "channel_id": "3066",
+                        "channel_href": "/watch.php?id=3066",
+                        "channel_title": "TV4 Sportkanalen Sweden",
+                        "data_ch": "tv4 sportkanalen sweden"
                     }
                 ]
             },
@@ -5624,6 +6419,20 @@
                         "channel_name": "TV4 Sport Live 1 Sweden",
                         "channel_id": "703",
                         "channel_href": "/watch.php?id=703",
+                        "channel_title": "TV4 Sport Live 1 Sweden",
+                        "data_ch": "tv4 sport live 1 sweden"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1216",
+                        "channel_href": "/watch.php?id=1216",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
+                        "channel_name": "TV4 Sport Live 1 Sweden",
+                        "channel_id": "3061",
+                        "channel_href": "/watch.php?id=3061",
                         "channel_title": "TV4 Sport Live 1 Sweden",
                         "data_ch": "tv4 sport live 1 sweden"
                     }
@@ -5642,11 +6451,25 @@
                         "data_ch": "tv4 sport live 2 sweden"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1214",
+                        "channel_href": "/watch.php?id=1214",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
                         "channel_name": "Sport 1 CZ",
                         "channel_id": "1034",
                         "channel_href": "/watch.php?id=1034",
                         "channel_title": "Sport 1 CZ",
                         "data_ch": "sport 1 cz"
+                    },
+                    {
+                        "channel_name": "TV4 Sport Live 2 Sweden",
+                        "channel_id": "3062",
+                        "channel_href": "/watch.php?id=3062",
+                        "channel_title": "TV4 Sport Live 2 Sweden",
+                        "data_ch": "tv4 sport live 2 sweden"
                     }
                 ]
             },
@@ -5661,6 +6484,20 @@
                         "channel_href": "/watch.php?id=700",
                         "channel_title": "TV4 Hockey Sweden",
                         "data_ch": "tv4 hockey sweden"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1219",
+                        "channel_href": "/watch.php?id=1219",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
+                        "channel_name": "TV4 Hockey Sweden",
+                        "channel_id": "3065",
+                        "channel_href": "/watch.php?id=3065",
+                        "channel_title": "TV4 Hockey Sweden",
+                        "data_ch": "tv4 hockey sweden"
                     }
                 ]
             },
@@ -5673,6 +6510,34 @@
                         "channel_name": "TV4 Sport Live 3 Sweden",
                         "channel_id": "705",
                         "channel_href": "/watch.php?id=705",
+                        "channel_title": "TV4 Sport Live 3 Sweden",
+                        "data_ch": "tv4 sport live 3 sweden"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1217",
+                        "channel_href": "/watch.php?id=1217",
+                        "channel_title": "Event SD Stream",
+                        "data_ch": "event sd stream"
+                    },
+                    {
+                        "channel_name": "TV4 Sport Live 3 Sweden",
+                        "channel_id": "3063",
+                        "channel_href": "/watch.php?id=3063",
+                        "channel_title": "TV4 Sport Live 3 Sweden",
+                        "data_ch": "tv4 sport live 3 sweden"
+                    }
+                ]
+            },
+            {
+                "event": "\ud83c\udfd2 Sweden - SHL : Leksands IF vs Kalmar HC",
+                "time": "18:00",
+                "time_visible": "18:00",
+                "channels": [
+                    {
+                        "channel_name": "TV4 Sport Live 3 Sweden",
+                        "channel_id": "3067",
+                        "channel_href": "/watch.php?id=3067",
                         "channel_title": "TV4 Sport Live 3 Sweden",
                         "data_ch": "tv4 sport live 3 sweden"
                     }
